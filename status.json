@@ -1,5 +1,5 @@
 {
-  "successful": 353,
+  "successful": 351,
   "failed": [
     {
       "name": "Rowdy",
@@ -8,6 +8,10 @@
     {
       "name": "Krutomýval",
       "url": "https://www.krutomyval.com/"
+    },
+    {
+      "name": "Svět podle Serotonina",
+      "url": "https://drserotonin.blogspot.com/"
     },
     {
       "name": "Liška H. Ryška",
@@ -52,6 +56,10 @@
     {
       "name": "Galerie aTeo.cz",
       "url": "http://ateo.cz/texty/"
+    },
+    {
+      "name": "Tipy na výlety a turistika",
+      "url": "https://blog.veruce.cz/"
     },
     {
       "name": "Axina",
