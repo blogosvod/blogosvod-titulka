@@ -1,29 +1,69 @@
 {
-  "successful": 351,
+  "successful": 339,
   "failed": [
     {
       "name": "Rowdy",
       "url": "https://rowdy.blokuje.cz/"
     },
     {
+      "name": "Svět Helgy",
+      "url": "https://svethelgy.blogspot.com/"
+    },
+    {
       "name": "Krutomýval",
       "url": "https://www.krutomyval.com/"
+    },
+    {
+      "name": "Svět podle Serotonina",
+      "url": "https://drserotonin.blogspot.com/"
+    },
+    {
+      "name": "Nářky jedné mařky",
+      "url": "https://narky-jedne-marky.blogspot.com/"
+    },
+    {
+      "name": "Všehochuť",
+      "url": "https://pavlinyvytvory.blogspot.com/"
     },
     {
       "name": "Liška H. Ryška",
       "url": "https://liska.blokuje.cz/"
     },
     {
+      "name": "Žena s moly",
+      "url": "https://zenasmoly.blogspot.com/"
+    },
+    {
+      "name": "Posezení u Báry",
+      "url": "http://ubary.blogspot.com/"
+    },
+    {
       "name": "Wien na cestách",
       "url": "http://wien.pise.cz/"
+    },
+    {
+      "name": "Zatím je to dobrý...",
+      "url": "http://zatimjetodobry.blogspot.com/"
     },
     {
       "name": "Rýpání do škeble",
       "url": "http://rulisa.mzf.cz/"
     },
     {
+      "name": "Šeptání do vrby",
+      "url": "https://dovrby.blogspot.com/"
+    },
+    {
+      "name": "Padesátka Míša",
+      "url": "https://padesatka-misa.blogspot.com/"
+    },
+    {
       "name": "Moravská Ruža",
       "url": "https://moravskaruza.blogspot.com/"
+    },
+    {
+      "name": "Mlejnek na maso",
+      "url": "http://mlejneknamaso.blogspot.com/"
     },
     {
       "name": "Chinin",
@@ -36,6 +76,10 @@
     {
       "name": "a v o c o d e",
       "url": "https://avocode.blokuje.cz/"
+    },
+    {
+      "name": "Vědmino teritorium",
+      "url": "https://blackiina-tvorba.blogspot.com/"
     },
     {
       "name": "dr.laborator",
@@ -64,6 +108,10 @@
     {
       "name": "Visutá zahrada",
       "url": "https://visutazahrada.blogspot.com/"
+    },
+    {
+      "name": "Kreperat",
+      "url": "https://kreperat.blogspot.com/"
     },
     {
       "name": "Deník farářky",
