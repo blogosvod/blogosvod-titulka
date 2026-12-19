@@ -1,17 +1,21 @@
 {
-  "successful": 346,
+  "successful": 353,
   "failed": [
+    {
+      "name": "Rowdy",
+      "url": "https://rowdy.blokuje.cz/"
+    },
     {
       "name": "Krutomýval",
       "url": "https://www.krutomyval.com/"
     },
     {
-      "name": "Wien na cestách",
-      "url": "http://wien.pise.cz/"
+      "name": "Liška H. Ryška",
+      "url": "https://liska.blokuje.cz/"
     },
     {
-      "name": "Alinčin blok",
-      "url": "https://alincinblok.wordpress.com/"
+      "name": "Wien na cestách",
+      "url": "http://wien.pise.cz/"
     },
     {
       "name": "Rýpání do škeble",
@@ -28,6 +32,10 @@
     {
       "name": "Rozvedená bloguje",
       "url": "https://rozvedena.blokuje.cz/"
+    },
+    {
+      "name": "a v o c o d e",
+      "url": "https://avocode.blokuje.cz/"
     },
     {
       "name": "dr.laborator",
@@ -270,44 +278,8 @@
       "url": "https://lee-banda.blogspot.com/"
     },
     {
-      "name": "Milý deníčku !",
-      "url": "http://patchwork-mirka.blogspot.com/"
-    },
-    {
-      "name": "Jednoduchá krása",
-      "url": "http://jednoduchakrasa.blogspot.com/"
-    },
-    {
-      "name": "A BIT OF JITT",
-      "url": "http://www.abitofjitt.cz/"
-    },
-    {
-      "name": "Another Dominika",
-      "url": "http://www.anotherdominika.cz/"
-    },
-    {
-      "name": "BARBORAH",
-      "url": "https://www.barborah.com/"
-    },
-    {
-      "name": "Catherine Black",
-      "url": "https://catherinexblack.blogspot.com/"
-    },
-    {
       "name": "Můj svět",
       "url": "http://damn-girl.pise.cz/"
-    },
-    {
-      "name": "Obyčejně neobyčejný život snílka",
-      "url": "http://obycejne-neobycejna.blogspot.com/"
-    },
-    {
-      "name": "Deer Veru",
-      "url": "http://deerveru.blogspot.com/"
-    },
-    {
-      "name": "DISCOVERINGGLAM",
-      "url": "https://discoveringglam.blogspot.com/search/label/fashion?max-results=12"
     },
     {
       "name": "Hrozně tajný deník",
