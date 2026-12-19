@@ -1,5 +1,5 @@
 {
-  "successful": 351,
+  "successful": 350,
   "failed": [
     {
       "name": "Rowdy",
@@ -16,6 +16,10 @@
     {
       "name": "Wien na cestách",
       "url": "http://wien.pise.cz/"
+    },
+    {
+      "name": "Alinčin blok",
+      "url": "https://alincinblok.wordpress.com/"
     },
     {
       "name": "Rýpání do škeble",
