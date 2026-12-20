@@ -1,5 +1,5 @@
 {
-  "successful": 344,
+  "successful": 346,
   "failed": [
     {
       "name": "Rowdy",
@@ -60,10 +60,6 @@
     {
       "name": "Galerie aTeo.cz",
       "url": "http://ateo.cz/texty/"
-    },
-    {
-      "name": "Tipy na výlety a turistika",
-      "url": "https://blog.veruce.cz/"
     },
     {
       "name": "Axina",
@@ -244,10 +240,6 @@
     {
       "name": "LOGOUT / OK1ZXS - blog",
       "url": "http://i-logout.cz/blog"
-    },
-    {
-      "name": "Graverův virtuální choromyslinec",
-      "url": "https://gravers.net/"
     },
     {
       "name": "Lokutus.cz",
