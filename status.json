@@ -1,5 +1,5 @@
 {
-  "successful": 352,
+  "successful": 353,
   "failed": [
     {
       "name": "Rowdy",
@@ -52,10 +52,6 @@
     {
       "name": "Galerie aTeo.cz",
       "url": "http://ateo.cz/texty/"
-    },
-    {
-      "name": "Tipy na výlety a turistika",
-      "url": "https://blog.veruce.cz/"
     },
     {
       "name": "Axina",
