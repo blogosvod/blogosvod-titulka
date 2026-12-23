@@ -1,5 +1,5 @@
 {
-  "successful": 353,
+  "successful": 335,
   "failed": [
     {
       "name": "Rowdy",
@@ -44,6 +44,10 @@
     {
       "name": "Ad Astra",
       "url": "https://maglaiz.cz/"
+    },
+    {
+      "name": "METTEORWA",
+      "url": "http://metteorwa.cz/"
     },
     {
       "name": "Kerria a její svět",
@@ -338,20 +342,88 @@
       "url": "https://orvokki.sk/"
     },
     {
+      "name": "Berry",
+      "url": "https://berry.commixture.com/"
+    },
+    {
+      "name": "Cinealton",
+      "url": "https://cinealton.blogspot.com/"
+    },
+    {
       "name": "Zahrada, květiny a jiné radosti",
       "url": "https://"
+    },
+    {
+      "name": "Z mojej kuchyne i fotoaparátu ...",
+      "url": "http://klaura-dnes.blogspot.com/"
+    },
+    {
+      "name": "Lenka včelka",
+      "url": "https://lenkavcelka.blogspot.com/"
+    },
+    {
+      "name": "Majunka blog",
+      "url": "https://majunka2.blogspot.com/"
+    },
+    {
+      "name": "Máta a skořice",
+      "url": "https://mata-a-skorice.blogspot.com/"
+    },
+    {
+      "name": "swetla",
+      "url": "http://sweetlaj.blogspot.com/"
+    },
+    {
+      "name": "U babičky v domečku",
+      "url": "https://ubabickyvdomecku.blogspot.com/"
+    },
+    {
+      "name": "Eklektický domov",
+      "url": "https://eklektickydomov.blogspot.com/"
+    },
+    {
+      "name": "bubatko",
+      "url": "http://balgova.blogspot.com/"
+    },
+    {
+      "name": "Cinnamon and Solitude",
+      "url": "https://cinnamon-and-solitude.blogspot.com/"
     },
     {
       "name": "padenakrku",
       "url": "https://www.padenakrku.cz/"
     },
     {
+      "name": "Hrozně tajná píše",
+      "url": "https://hroznetajna.blogspot.com/"
+    },
+    {
+      "name": "My fantasy world",
+      "url": "https://momentyzmehozivota.blogspot.com/"
+    },
+    {
       "name": "zlomenymec.pise",
       "url": "https://https://zlomenymec.blogspot.com/"
     },
     {
+      "name": "Rebarbora píše",
+      "url": "https://rebarbora-pise.blogspot.com/"
+    },
+    {
       "name": "strasilkapise.cz",
       "url": "https://strasilkapise.cz/#"
+    },
+    {
+      "name": "U Karol",
+      "url": "https://u-karol.blogspot.com/"
+    },
+    {
+      "name": "Raduš zase píše!",
+      "url": "https://radus-pise.blogspot.com/"
+    },
+    {
+      "name": "Karolíniny Vary",
+      "url": "https://karivary.blogspot.com/"
     }
   ]
 }
