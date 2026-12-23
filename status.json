@@ -1,5 +1,5 @@
 {
-  "successful": 353,
+  "successful": 343,
   "failed": [
     {
       "name": "Rowdy",
@@ -16,6 +16,10 @@
     {
       "name": "Wien na cestách",
       "url": "http://wien.pise.cz/"
+    },
+    {
+      "name": "Alinčin blok",
+      "url": "https://alincinblok.wordpress.com/"
     },
     {
       "name": "Rýpání do škeble",
@@ -44,6 +48,10 @@
     {
       "name": "Ad Astra",
       "url": "https://maglaiz.cz/"
+    },
+    {
+      "name": "METTEORWA",
+      "url": "http://metteorwa.cz/"
     },
     {
       "name": "Kerria a její svět",
@@ -186,8 +194,32 @@
       "url": "https://latrynablog.blogspot.com/"
     },
     {
+      "name": "♥ Verunecka ♥",
+      "url": "https://veruneeecka.blogspot.com/"
+    },
+    {
+      "name": "Vaření u Hošandy",
+      "url": "https://hosanda-vareni.blogspot.com/"
+    },
+    {
+      "name": "TVOŘÍM, TVOŘÍŠ, TVOŘÍME",
+      "url": "https://inkafej.blogspot.com/"
+    },
+    {
+      "name": "NESTO",
+      "url": "http://www.nesto.cz/"
+    },
+    {
+      "name": "kudy-kam...",
+      "url": "http://kudy-kam.blogspot.com/"
+    },
+    {
       "name": "Kouzelná vařečka",
       "url": "http://rurbanczykova.blogspot.com/"
+    },
+    {
+      "name": "Jana Grešáková",
+      "url": "http://gresakova.blogspot.com/"
     },
     {
       "name": "Auryn Book - spisovatelský deníček",
@@ -204,6 +236,10 @@
     {
       "name": "Blog Jiřího Kýra",
       "url": "http://jk.pise.cz/"
+    },
+    {
+      "name": "Tichý koutek",
+      "url": "https://www.tichy-koutek.cz/"
     },
     {
       "name": "jaminau",
@@ -336,6 +372,10 @@
     {
       "name": "Orvokki's blog",
       "url": "https://orvokki.sk/"
+    },
+    {
+      "name": "Berry",
+      "url": "https://berry.commixture.com/"
     },
     {
       "name": "Zahrada, květiny a jiné radosti",
