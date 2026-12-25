@@ -1,6 +1,10 @@
 {
-  "successful": 355,
+  "successful": 353,
   "failed": [
+    {
+      "name": "Rowdy",
+      "url": "https://rowdy.blokuje.cz/"
+    },
     {
       "name": "Krutomýval",
       "url": "https://www.krutomyval.com/"
@@ -14,10 +18,6 @@
       "url": "http://wien.pise.cz/"
     },
     {
-      "name": "Alinčin blok",
-      "url": "https://alincinblok.wordpress.com/"
-    },
-    {
       "name": "Rýpání do škeble",
       "url": "http://rulisa.mzf.cz/"
     },
@@ -28,6 +28,14 @@
     {
       "name": "Chinin",
       "url": "http://chinin.olmer.cz/"
+    },
+    {
+      "name": "Rozvedená bloguje",
+      "url": "https://rozvedena.blokuje.cz/"
+    },
+    {
+      "name": "a v o c o d e",
+      "url": "https://avocode.blokuje.cz/"
     },
     {
       "name": "dr.laborator",
