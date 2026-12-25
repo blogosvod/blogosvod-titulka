@@ -1,5 +1,5 @@
 {
-  "successful": 354,
+  "successful": 355,
   "failed": [
     {
       "name": "Krutomýval",
@@ -28,10 +28,6 @@
     {
       "name": "Chinin",
       "url": "http://chinin.olmer.cz/"
-    },
-    {
-      "name": "a v o c o d e",
-      "url": "https://avocode.blokuje.cz/"
     },
     {
       "name": "dr.laborator",
